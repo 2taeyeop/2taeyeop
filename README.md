@@ -32,22 +32,22 @@
 
 #### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,vite,vitest" />
 </p>
 
 #### Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,py,fastapi,nodejs,mysql,redis,sqlite,firebase" />
 </p>
 
 #### DevOps / Infra
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,nginx,github" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,jenkins,grafana,prometheus,ubuntu,bash,git,github" />
 </p>
 
 #### Etc
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,figma,androidstudio,notion,selenium,cpp,c" />
+  <img src="https://skillicons.dev/icons?i=vscode,idea,figma,androidstudio,notion,selenium,unity,cs,cpp,c" />
 </p>
 
 <br>
