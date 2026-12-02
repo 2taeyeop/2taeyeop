@@ -30,91 +30,87 @@
 
 ## Tech Stacks
 
-#### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,vite,tailwind,styledcomponents,materialui,threejs,d3,vitest,jest" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router"/>
-  <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios"/>
-  <img src="https://img.shields.io/badge/Recoil-3578E5?style=flat-square&logo=recoil&logoColor=white" alt="Recoil"/>
-  <img src="https://img.shields.io/badge/SWR-000000?style=flat-square&logo=swr&logoColor=white" alt="SWR"/>
-  <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI"/>
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion"/>
-  <img src="https://img.shields.io/badge/Kakao_Maps_API-FFCD00?style=flat-square&logo=kakao&logoColor=black" alt="Kakao Maps API"/>
-  <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics"/>
-  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square" alt="WebSocket"/>
-  <img src="https://img.shields.io/badge/Web_Audio_API-4285F4?style=flat-square" alt="Web Audio API"/>
-</p>
-
-#### Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,flutter,dart" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native"/>
-  <img src="https://img.shields.io/badge/React_Navigation-6B52AE?style=flat-square&logo=react&logoColor=white" alt="React Navigation"/>
-</p>
-
-#### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,gradle,py,fastapi,nodejs,express,mysql,redis,sqlite,kafka,firebase" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>
-  <img src="https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Batch"/>
-  <img src="https://img.shields.io/badge/QueryDSL-0769AD?style=flat-square" alt="QueryDSL"/>
-  <img src="https://img.shields.io/badge/Lombok-BC4521?style=flat-square" alt="Lombok"/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger"/>
-  <img src="https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit5"/>
-  <img src="https://img.shields.io/badge/Mockito-78A641?style=flat-square" alt="Mockito"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
-  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API"/>
-</p>
-
-#### DevOps / Infra
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,jenkins,grafana,prometheus,ubuntu,bash,git,github,cloudflare" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Grafana_Loki-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana Loki"/>
-  <img src="https://img.shields.io/badge/systemd-201A26?style=flat-square&logo=linux&logoColor=white" alt="systemd"/>
-</p>
-
-#### AI / Data
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,opencv" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white" alt="Polars"/>
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=python&logoColor=white" alt="XGBoost"/>
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" alt="Google Colab"/>
-</p>
-
-#### Game / XR
-<p>
-  <img src="https://skillicons.dev/icons?i=unity,cs" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/COLMAP-4B5563?style=flat-square" alt="COLMAP"/>
-  <img src="https://img.shields.io/badge/3D_Gaussian_Splatting-6E40C9?style=flat-square" alt="3D Gaussian Splatting"/>
-</p>
-
-#### Etc
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,visualstudio,figma,notion,selenium,cpp,c" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
-</p>
+<table>
+  <tr>
+    <th>Frontend</th>
+    <td width="412"><img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,vite,tailwind,styledcomponents,materialui,threejs,d3,vitest,jest&perline=7" /></td>
+    <td>
+    <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router"/>
+    <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios"/>
+    <img src="https://img.shields.io/badge/Recoil-3578E5?style=flat-square&logo=recoil&logoColor=white" alt="Recoil"/>
+    <img src="https://img.shields.io/badge/SWR-000000?style=flat-square&logo=swr&logoColor=white" alt="SWR"/>
+    <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI"/>
+    <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion"/>
+    <img src="https://img.shields.io/badge/Kakao_Maps_API-FFCD00?style=flat-square&logo=kakao&logoColor=black" alt="Kakao Maps API"/>
+    <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics"/>
+    <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square" alt="WebSocket"/>
+    <img src="https://img.shields.io/badge/Web_Audio_API-4285F4?style=flat-square" alt="Web Audio API"/>
+    </td>
+  </tr>
+  <tr>
+    <th>Mobile</th>
+    <td width="412"><img src="https://skillicons.dev/icons?i=androidstudio,kotlin,flutter,dart&perline=7" /></td>
+    <td>
+    <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native"/>
+    <img src="https://img.shields.io/badge/React_Navigation-6B52AE?style=flat-square&logo=react&logoColor=white" alt="React Navigation"/>
+    </td>
+  </tr>
+  <tr>
+    <th>Backend</th>
+    <td width="412"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,gradle,py,fastapi,nodejs,express,mysql,redis,sqlite,kafka,firebase&perline=7" /></td>
+    <td>
+    <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+    <img src="https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Batch"/>
+    <img src="https://img.shields.io/badge/QueryDSL-0769AD?style=flat-square" alt="QueryDSL"/>
+    <img src="https://img.shields.io/badge/Lombok-BC4521?style=flat-square" alt="Lombok"/>
+    <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger"/>
+    <img src="https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit5"/>
+    <img src="https://img.shields.io/badge/Mockito-78A641?style=flat-square" alt="Mockito"/>
+    <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
+    <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
+    <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API"/>
+    </td>
+  </tr>
+  <tr>
+    <th>DevOps / Infra</th>
+    <td width="412"><img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,jenkins,grafana,prometheus,ubuntu,bash,git,github,cloudflare&perline=6" /></td>
+    <td>
+    <img src="https://img.shields.io/badge/Grafana_Loki-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana Loki"/>
+    <img src="https://img.shields.io/badge/systemd-201A26?style=flat-square&logo=linux&logoColor=white" alt="systemd"/>
+    </td>
+  </tr>
+  <tr>
+    <th>AI / Data</th>
+    <td width="412"><img src="https://skillicons.dev/icons?i=sklearn,opencv&perline=7" /></td>
+    <td>
+    <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
+    <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib"/>
+    <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn"/>
+    <img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white" alt="Polars"/>
+    <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
+    <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=python&logoColor=white" alt="XGBoost"/>
+    <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe"/>
+    <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+    <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" alt="Google Colab"/>
+    </td>
+  </tr>
+  <tr>
+    <th>Game / XR</th>
+    <td width="412"><img src="https://skillicons.dev/icons?i=unity,cs&perline=7" /></td>
+    <td>
+    <img src="https://img.shields.io/badge/COLMAP-4B5563?style=flat-square" alt="COLMAP"/>
+    <img src="https://img.shields.io/badge/3D_Gaussian_Splatting-6E40C9?style=flat-square" alt="3D Gaussian Splatting"/>
+    </td>
+  </tr>
+  <tr>
+    <th>Etc</th>
+    <td width="412"><img src="https://skillicons.dev/icons?i=vscode,idea,visualstudio,figma,notion,selenium,cpp,c&perline=4" /></td>
+    <td>
+    <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
+    </td>
+  </tr>
+</table>
 
 <br>
 
